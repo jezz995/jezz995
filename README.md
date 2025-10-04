@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi there 👋 Welcome
 
-<!--
-**jezz995/jezz995** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my Github Profile, Where you can find all my little projects here
 
-Here are some ideas to get you started:
+## I'm currently 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a software tester myself but currently Working as a Manual tester. i've been working in various software projects, so this repo is 
+kinda my mancave to learn, practice and build something related to QA or other things.
+
+- 🔭 I’m currently working as a software tester 
+- 🌱 I’m currently learning Software testing with different tools ( Selenium, Cypress, Katalon Etc.)
+
+## Fun Fact
+
+- i am also a electronic engineer so maybe in the future this repo will held my electronic projects such as Iot and MCU
+- I love music ,well that's on of my source of energy haha
+
+## Find me at
+
+- this repo
+- my linkedin link in the profile
+
+## Thank's !!
+
+
